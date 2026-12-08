@@ -5888,5 +5888,23 @@
    "wecom_hook": "sent",
    "tg": "failed"
   }
+ },
+ "a79d806471567c9f": {
+  "mode": "audit_alert",
+  "ts": "2026-12-08 08:41:35",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent"
+  }
+ },
+ "73b709a45d410e82": {
+  "mode": "data_blocked_close",
+  "ts": "2026-12-08 08:52:34",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
  }
 }
