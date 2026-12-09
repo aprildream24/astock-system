@@ -5989,7 +5989,7 @@
  },
  "0e37314bc0b09638": {
   "mode": "audit_alert",
-  "ts": "2026-12-09 19:48:37",
+  "ts": "2026-12-09 20:02:38",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -6058,6 +6058,16 @@
  "4cc403b5b84d2594": {
   "mode": "build_close",
   "ts": "2026-12-09 15:30:02",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "e8fe367d9c88242d": {
+  "mode": "review",
+  "ts": "2026-12-09 20:11:18",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
