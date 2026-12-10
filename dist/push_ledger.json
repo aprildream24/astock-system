@@ -6074,5 +6074,33 @@
    "wecom_hook": "sent",
    "tg": "failed"
   }
+ },
+ "cde701d5d9d06887": {
+  "mode": "audit_alert",
+  "ts": "2026-12-10 08:50:46",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent"
+  }
+ },
+ "3c546ecc21d1f101": {
+  "mode": "build_pre",
+  "ts": "2026-12-10 09:02:15",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "1240712543f5e805": {
+  "mode": "holding_check",
+  "ts": "2026-12-10 09:03:07",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
  }
 }
