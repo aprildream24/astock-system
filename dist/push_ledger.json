@@ -6469,7 +6469,7 @@
  },
  "ee348338be9b15b6": {
   "mode": "audit_alert",
-  "ts": "2026-12-16 13:10:49",
+  "ts": "2026-12-16 14:41:06",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -6538,6 +6538,26 @@
  "ecb8df9f3e7e8aa8": {
   "mode": "exec_auto",
   "ts": "2026-12-16 13:20:19",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "81837957672c90fe": {
+  "mode": "intraday_pm",
+  "ts": "2026-12-16 14:42:12",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "450a69786db200b3": {
+  "mode": "exec_auto",
+  "ts": "2026-12-16 14:43:08",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
