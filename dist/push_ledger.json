@@ -6469,7 +6469,7 @@
  },
  "ee348338be9b15b6": {
   "mode": "audit_alert",
-  "ts": "2026-12-16 19:50:53",
+  "ts": "2026-12-16 20:02:35",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -6558,6 +6558,16 @@
  "450a69786db200b3": {
   "mode": "exec_auto",
   "ts": "2026-12-16 14:43:08",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "5d441c1f1022061d": {
+  "mode": "review",
+  "ts": "2026-12-16 20:11:05",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
