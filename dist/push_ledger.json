@@ -6469,7 +6469,7 @@
  },
  "ee348338be9b15b6": {
   "mode": "audit_alert",
-  "ts": "2026-12-16 09:25:39",
+  "ts": "2026-12-16 09:45:49",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -6498,6 +6498,26 @@
  "e0a264b915351cc9": {
   "mode": "build_auction",
   "ts": "2026-12-16 09:33:34",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "726f67163f7c31a0": {
+  "mode": "holding_intraday",
+  "ts": "2026-12-16 09:46:48",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "f591ee492f5218bb": {
+  "mode": "intraday_am",
+  "ts": "2026-12-16 09:47:41",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
