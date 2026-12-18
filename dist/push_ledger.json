@@ -6675,7 +6675,7 @@
  },
  "fd7ecefe9bcd5574": {
   "mode": "audit_alert",
-  "ts": "2026-12-18 13:42:45",
+  "ts": "2026-12-18 14:40:54",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -6734,6 +6734,16 @@
  "a64897b9f9dbf7df": {
   "mode": "intraday_am",
   "ts": "2026-12-18 09:51:32",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "1767c318678cac5a": {
+  "mode": "intraday_pm",
+  "ts": "2026-12-18 14:41:45",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
