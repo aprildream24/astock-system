@@ -7145,7 +7145,7 @@
  },
  "61f97087130a0f8e": {
   "mode": "audit_alert",
-  "ts": "2026-12-25 15:22:40",
+  "ts": "2026-12-25 20:02:38",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -7214,6 +7214,16 @@
  "1fcda42777ce26b0": {
   "mode": "build_close",
   "ts": "2026-12-25 15:31:25",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "2c6863878257f98c": {
+  "mode": "review",
+  "ts": "2026-12-25 20:13:09",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
