@@ -7605,7 +7605,7 @@
  },
  "667e3f3f3dc64ae9": {
   "mode": "audit_alert",
-  "ts": "2027-01-01 09:25:38",
+  "ts": "2027-01-01 09:45:52",
   "status": "sent",
   "channels": {
    "pushplus": "sent"
@@ -7634,6 +7634,26 @@
  "9fac47218149f4f0": {
   "mode": "holding_check",
   "ts": "2027-01-01 09:37:55",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "1ac83469462adef9": {
+  "mode": "holding_intraday",
+  "ts": "2027-01-01 09:46:58",
+  "status": "sent",
+  "channels": {
+   "pushplus": "sent",
+   "wecom_hook": "sent",
+   "tg": "failed"
+  }
+ },
+ "dd6812cc9ee5b8af": {
+  "mode": "intraday_am",
+  "ts": "2027-01-01 09:47:52",
   "status": "sent",
   "channels": {
    "pushplus": "sent",
